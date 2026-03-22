@@ -1,0 +1,18 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# Maven
+target/
+*.log
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Резервные копии редактора
+*.swp
+*.swo
+*~
